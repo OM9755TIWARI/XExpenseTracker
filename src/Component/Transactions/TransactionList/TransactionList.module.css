@@ -1,0 +1,20 @@
+.list,
+.emptyTransactionsWrapper {
+  background: #fff;
+  border-radius: 10px;
+  padding: 24px;
+}
+
+.transactionWrapper h2 {
+  font-size: 28px;
+  color: white;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 767px) {
+  .transactionWrapper h2 {
+    text-align: center;
+    color: white;
+  }
+}
